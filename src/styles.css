@@ -1,7 +1,7 @@
 :root {
-  --sb-primary: #5b4fc7;
+  --sb-primary: #0E7490;
   --sb-primary-dark: #4338a8;
-  --sb-primary-light: #ede9fe;
+  --sb-primary-light: #eef5f7;
   --sb-accent: #14b8a6;
   --sb-bg: #f8f9fb;
   --sb-surface: #ffffff;
@@ -113,20 +113,20 @@ body.dark-theme mat-sidenav { background: var(--sb-surface) !important; border-c
 body.dark-theme mat-sidenav .mat-mdc-list-item { color: #ccc !important; }
 body.dark-theme mat-sidenav .active-nav { background: var(--sb-primary) !important; color: #fff !important; }
 body.dark-theme .menu-header small { color: var(--sb-text-muted); }
-body.dark-theme .role-badge { background: var(--sb-primary); color: #ede9fe; }
+body.dark-theme .role-badge { background: var(--sb-primary); color: #eef5f7; }
 body.dark-theme .shortcuts-modal { background: var(--sb-surface); color: var(--sb-text); }
 body.dark-theme kbd { background: #2d2d44; border-color: var(--sb-border); color: var(--sb-text); }
 body.dark-theme .demo-credentials { background: #1a2332; }
 body.dark-theme .demo-credentials p { color: #ccc; }
 body.dark-theme .error-msg { background: #4e1a1a; color: #ff8a80; }
-body.dark-theme .auth-container { background: linear-gradient(135deg, #0d0d1a 0%, #1a1a2e 50%, #1d1d40 100%); }
-body.dark-theme h1, body.dark-theme h2, body.dark-theme h3 { color: #c4b5fd !important; }
-body.dark-theme a { color: #c4b5fd; }
+body.dark-theme .auth-container { background: #0d0d1a; }
+body.dark-theme h1, body.dark-theme h2, body.dark-theme h3 { color: #b7d5de !important; }
+body.dark-theme a { color: #b7d5de; }
 body.dark-theme .mat-mdc-menu-panel { background: var(--sb-surface) !important; }
 body.dark-theme .mat-mdc-menu-item { color: var(--sb-text) !important; }
 body.dark-theme .mat-mdc-chip { background: #2d2d44 !important; color: var(--sb-text) !important; }
-body.dark-theme .metric-value { color: #c4b5fd; }
-body.dark-theme .metric-icon { color: #c4b5fd; }
+body.dark-theme .metric-value { color: #b7d5de; }
+body.dark-theme .metric-icon { color: #b7d5de; }
 body.dark-theme .test-item { border-color: var(--sb-border); }
 body.dark-theme .report-card { background: var(--sb-surface); }
 body.dark-theme .uptime-badge { background: #1a2332; color: var(--sb-text-muted); }

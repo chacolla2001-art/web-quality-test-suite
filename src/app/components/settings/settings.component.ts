@@ -101,7 +101,7 @@ import { ThemeService, AppSettings } from '../../services/theme.service';
   `,
   styles: [`
     .settings-page { padding: 24px; max-width: 900px; margin: 0 auto; }
-    .settings-page h1 { display: flex; align-items: center; gap: 8px; color: #1a237e; margin-bottom: 24px; }
+    .settings-page h1 { display: flex; align-items: center; gap: 8px; color: #0d5368; margin-bottom: 24px; }
     .settings-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .setting-row { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #eee; }
     .setting-row p { margin: 2px 0 0; font-size: 0.85rem; color: #666; }

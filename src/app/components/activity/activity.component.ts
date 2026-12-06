@@ -42,12 +42,12 @@ import { NotificationService, ActivityEntry } from '../../services/notification.
   `,
   styles: [`
     .activity-page { padding: 24px; max-width: 800px; margin: 0 auto; }
-    .activity-page h1 { display: flex; align-items: center; gap: 8px; color: #1a237e; margin-bottom: 24px; }
+    .activity-page h1 { display: flex; align-items: center; gap: 8px; color: #0d5368; margin-bottom: 24px; }
     .timeline { position: relative; padding-left: 24px; }
     .timeline::before { content: ''; position: absolute; left: 8px; top: 0; bottom: 0; width: 2px; background: #e0e0e0; }
     .timeline-item { position: relative; margin-bottom: 12px; }
     .timeline-dot { position: absolute; left: -20px; top: 16px; width: 12px; height: 12px; border-radius: 50%; background: #9e9e9e; border: 2px solid white; }
-    .timeline-dot.run { background: #1565c0; }
+    .timeline-dot.run { background: #0d637c; }
     .timeline-dot.login { background: #2e7d32; }
     .timeline-dot.setting { background: #e65100; }
     .timeline-card { margin-left: 8px; }
@@ -55,7 +55,7 @@ import { NotificationService, ActivityEntry } from '../../services/notification.
     .entry-time { font-size: 0.8rem; color: #999; }
     .entry-header strong { text-transform: capitalize; }
     p { margin: 4px 0; color: #555; font-size: 0.9rem; }
-    .entry-user { font-size: 0.8rem; color: #1a237e; font-weight: 500; }
+    .entry-user { font-size: 0.8rem; color: #0d5368; font-weight: 500; }
     .empty { text-align: center; padding: 40px; }
     .empty mat-icon { font-size: 48px; width: 48px; height: 48px; color: #ccc; }
   `]

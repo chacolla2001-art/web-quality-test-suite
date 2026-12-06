@@ -132,12 +132,12 @@ import { TestSuite, TestCase } from '../../models/test.models';
     .page-container { max-width: 1200px; margin: 0 auto; padding: 24px; }
     .page-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
     .breadcrumb { font-size: 0.85rem; color: #6b7280; margin-bottom: 4px; }
-    .breadcrumb a { color: #5b4fc7; text-decoration: none; }
+    .breadcrumb a { color: #0E7490; text-decoration: none; }
     h1 { margin: 0; font-size: 1.75rem; color: #1e1e2e; }
     .subtitle { margin: 4px 0 0; color: #6b7280; }
     .summary-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 32px; }
     .summary-card { background: white; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; text-align: center; }
-    .summary-icon { color: #5b4fc7; font-size: 28px; width: 28px; height: 28px; }
+    .summary-icon { color: #0E7490; font-size: 28px; width: 28px; height: 28px; }
     .summary-value { font-size: 2rem; font-weight: 700; color: #1e1e2e; }
     .summary-label { font-size: 0.85rem; color: #6b7280; }
     .passed-card .summary-value { color: #16a34a; }
@@ -145,8 +145,8 @@ import { TestSuite, TestCase } from '../../models/test.models';
     .failed-card .summary-value { color: #dc2626; }
     .failed-card .summary-icon { color: #dc2626; }
     .type-section { margin-bottom: 32px; }
-    .section-header { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid #ede9fe; }
-    .section-header mat-icon { color: #5b4fc7; }
+    .section-header { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid #eef5f7; }
+    .section-header mat-icon { color: #0E7490; }
     .section-header h2 { margin: 0; font-size: 1.2rem; color: #1e1e2e; }
     .test-count { font-size: 0.85rem; color: #6b7280; margin-left: auto; }
     .suite-card { margin-bottom: 16px; padding: 20px !important; }

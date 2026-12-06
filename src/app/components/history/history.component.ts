@@ -122,12 +122,12 @@ import { TestReport } from '../../models/test.models';
   styles: [`
     .history-page { padding: 24px; max-width: 1100px; margin: 0 auto; }
     .page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
-    .page-header h1 { display: flex; align-items: center; gap: 8px; color: #1a237e; margin: 0; }
+    .page-header h1 { display: flex; align-items: center; gap: 8px; color: #0d5368; margin: 0; }
     .header-actions { display: flex; gap: 8px; }
     .filters { display: flex; gap: 12px; margin-bottom: 16px; }
     .stats-bar { display: flex; gap: 16px; margin-bottom: 20px; padding: 16px; background: #f5f5f5; border-radius: 12px; }
     .stat { text-align: center; flex: 1; }
-    .val { display: block; font-size: 1.5rem; font-weight: 700; color: #1a237e; }
+    .val { display: block; font-size: 1.5rem; font-weight: 700; color: #0d5368; }
     .val.pass { color: #2e7d32; }
     .val.fail { color: #c62828; }
     .trend-card { margin-bottom: 20px; }

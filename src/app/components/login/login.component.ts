@@ -61,19 +61,19 @@ import { AuthService } from '../../services/auth.service';
     </div>
   `,
   styles: [`
-    .auth-container { display: flex; justify-content: center; align-items: center; min-height: 100vh; background: linear-gradient(135deg, #3b2f8a 0%, #5b4fc7 50%, #7c6dd8 100%); }
+    .auth-container { display: flex; justify-content: center; align-items: center; min-height: 100vh; background: #3b2f8a; }
     .auth-card { width: 100%; max-width: 420px; padding: 40px; border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,0.2); }
     .auth-header { text-align: center; margin-bottom: 24px; }
-    .auth-logo { font-size: 48px !important; width: 48px !important; height: 48px !important; color: #5b4fc7; margin-bottom: 8px; }
-    .auth-header h1 { margin: 8px 0 4px; font-size: 1.5rem; color: #5b4fc7; }
+    .auth-logo { font-size: 48px !important; width: 48px !important; height: 48px !important; color: #0E7490; margin-bottom: 8px; }
+    .auth-header h1 { margin: 8px 0 4px; font-size: 1.5rem; color: #0E7490; }
     .auth-header p { color: #6b7280; margin: 0; }
     .full-width { width: 100%; }
     .submit-btn { height: 48px; font-size: 1rem; margin-top: 8px; border-radius: 10px !important; }
     .error-msg { background: #fef2f2; color: #dc2626; padding: 12px; border-radius: 10px; margin-bottom: 16px; text-align: center; border: 1px solid #fecaca; }
     .auth-footer { text-align: center; margin-top: 20px; }
-    .auth-footer a { color: #5b4fc7; font-weight: 600; margin-left: 4px; text-decoration: none; }
+    .auth-footer a { color: #0E7490; font-weight: 600; margin-left: 4px; text-decoration: none; }
     .auth-footer a:hover { text-decoration: underline; }
-    .demo-credentials { margin-top: 20px; padding: 12px; background: #f5f3ff; border-radius: 10px; font-size: 0.85rem; border: 1px solid #ede9fe; }
+    .demo-credentials { margin-top: 20px; padding: 12px; background: #f5f3ff; border-radius: 10px; font-size: 0.85rem; border: 1px solid #eef5f7; }
     .demo-credentials p { margin: 2px 0; color: #374151; }
     .rate-limit-msg { background: #fef3c7; color: #92400e; padding: 12px; border-radius: 10px; margin-bottom: 16px; text-align: center; border: 1px solid #fde68a; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 600; }
   `]

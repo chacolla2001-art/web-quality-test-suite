@@ -62,19 +62,19 @@ import { AuthService } from '../../services/auth.service';
   `,
   styles: [`
     .profile-page { padding: 24px; max-width: 900px; margin: 0 auto; }
-    .profile-page h1 { display: flex; align-items: center; gap: 8px; color: #1a237e; margin-bottom: 24px; }
+    .profile-page h1 { display: flex; align-items: center; gap: 8px; color: #0d5368; margin-bottom: 24px; }
     .profile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .profile-card { grid-row: span 2; }
     .avatar-section { text-align: center; padding: 24px 0; }
-    .avatar { width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, #1a237e, #3949ab); color: white; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 700; margin: 0 auto 12px; }
+    .avatar { width: 80px; height: 80px; border-radius: 50%; background: #0d5368; color: white; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 700; margin: 0 auto 12px; }
     .info-row { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid #eee; color: #555; }
     .full-width { width: 100%; }
     .success-msg { color: #2e7d32; background: #e8f5e9; padding: 8px 12px; border-radius: 6px; margin-top: 8px; }
     .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .stat { text-align: center; }
-    .stat-value { display: block; font-size: 1.5rem; font-weight: 700; color: #1a237e; }
+    .stat-value { display: block; font-size: 1.5rem; font-weight: 700; color: #0d5368; }
     .stat-label { font-size: 0.85rem; color: #666; }
-    .role-admin { background: #e8eaf6 !important; color: #1a237e !important; }
+    .role-admin { background: #eef5f7 !important; color: #0d5368 !important; }
     .role-tester { background: #e0f2f1 !important; color: #004d40 !important; }
     .role-viewer { background: #fff3e0 !important; color: #e65100 !important; }
   `]

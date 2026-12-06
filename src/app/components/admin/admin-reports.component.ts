@@ -112,11 +112,11 @@ import { TestReport } from '../../models/test.models';
   styles: [`
     .admin-content { padding: 24px; }
     .page-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; }
-    .page-header h1 { color: #1a237e; margin: 0; }
+    .page-header h1 { color: #0d5368; margin: 0; }
     .header-actions { display: flex; align-items: center; gap: 12px; }
-    .report-count { background: #e8eaf6; color: #1a237e; padding: 4px 12px; border-radius: 16px; font-size: 0.85rem; }
+    .report-count { background: #eef5f7; color: #0d5368; padding: 4px 12px; border-radius: 16px; font-size: 0.85rem; }
     .data-table { width: 100%; border-collapse: collapse; }
-    .data-table th { text-align: left; padding: 12px; background: #e8eaf6; color: #1a237e; font-size: 0.85rem; }
+    .data-table th { text-align: left; padding: 12px; background: #eef5f7; color: #0d5368; font-size: 0.85rem; }
     .data-table td { padding: 10px 12px; border-bottom: 1px solid #eee; }
     .row-fail { background: #fff8f8; }
     .text-green { color: #2e7d32; font-weight: 600; }
@@ -133,8 +133,8 @@ import { TestReport } from '../../models/test.models';
     .summary-icon { font-size: 36px; width: 36px; height: 36px; }
     .summary-icon.good { color: #2e7d32; }
     .summary-icon.bad { color: #c62828; }
-    .summary-icon.neutral { color: #1565c0; }
-    .summary-value { display: block; font-size: 1.5rem; font-weight: 700; color: #1a237e; }
+    .summary-icon.neutral { color: #0d637c; }
+    .summary-value { display: block; font-size: 1.5rem; font-weight: 700; color: #0d5368; }
     .summary-label { font-size: 0.8rem; color: #666; }
   `]
 })

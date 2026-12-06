@@ -122,7 +122,7 @@ import { TestSuite, TestReport } from '../../models/test.models';
     .metric-card { text-align: center; }
     .metric-card.pass { background: #e8f5e9; }
     .metric-card.warn { background: #fff3e0; }
-    .metric-value { display: block; font-size: 2rem; font-weight: 700; color: #1a237e; }
+    .metric-value { display: block; font-size: 2rem; font-weight: 700; color: #0d5368; }
     .metric-label { color: #666; font-size: 0.9rem; }
     .suite-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 16px; }
     .suite-card { margin-bottom: 8px; }
@@ -135,7 +135,7 @@ import { TestSuite, TestReport } from '../../models/test.models';
     .test-item.failed { color: #c62828; }
     .test-item.running { color: #f57f17; }
     .recent-reports { margin-top: 32px; }
-    h2 { margin-bottom: 16px; color: #1a237e; }
+    h2 { margin-bottom: 16px; color: #0d5368; }
     .report-card { margin-bottom: 8px; transition: border-left 0.2s; border-left: 4px solid #4caf50; }
     .report-card.report-fail { border-left-color: #f44336; }
     .report-card mat-card-content { display: flex; justify-content: space-between; align-items: center; }

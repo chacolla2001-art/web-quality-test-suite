@@ -60,23 +60,23 @@ import { NotificationService, AppNotification } from '../../services/notificatio
   styles: [`
     .notif-page { padding: 24px; max-width: 800px; margin: 0 auto; }
     .page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
-    .page-header h1 { display: flex; align-items: center; gap: 8px; color: #1a237e; margin: 0; }
+    .page-header h1 { display: flex; align-items: center; gap: 8px; color: #0d5368; margin: 0; }
     .header-actions { display: flex; gap: 8px; }
     .badge-bar { margin-bottom: 16px; }
-    .chip-unread { background: #e3f2fd !important; color: #1565c0 !important; }
+    .chip-unread { background: #e3f2fd !important; color: #0d637c !important; }
     .notif-card { margin-bottom: 8px; cursor: pointer; transition: all 0.2s; }
     .notif-card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
-    .notif-card.unread { border-left: 4px solid #1565c0; background: #f8f9ff; }
+    .notif-card.unread { border-left: 4px solid #0d637c; background: #f8f9ff; }
     .notif-card mat-card-content { display: flex; align-items: flex-start; gap: 12px; }
     .notif-icon { margin-top: 2px; }
     .type-success .notif-icon { color: #2e7d32; }
     .type-error .notif-icon { color: #c62828; }
     .type-warning .notif-icon { color: #e65100; }
-    .type-info .notif-icon { color: #1565c0; }
+    .type-info .notif-icon { color: #0d637c; }
     .notif-body { flex: 1; }
     .notif-body p { margin: 4px 0; color: #555; font-size: 0.9rem; }
     .notif-time { font-size: 0.8rem; color: #999; }
-    .unread-dot { width: 10px; height: 10px; border-radius: 50%; background: #1565c0; flex-shrink: 0; margin-top: 6px; }
+    .unread-dot { width: 10px; height: 10px; border-radius: 50%; background: #0d637c; flex-shrink: 0; margin-top: 6px; }
     .empty { text-align: center; padding: 40px; }
     .empty mat-icon { font-size: 48px; width: 48px; height: 48px; color: #ccc; }
   `]

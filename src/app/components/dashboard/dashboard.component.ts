@@ -223,21 +223,21 @@ import { TestSuite, TestReport } from '../../models/test.models';
   `,
   styles: [`
     .dashboard-header { padding: 20px 24px 0; display: flex; justify-content: space-between; align-items: flex-start; max-width: 1200px; margin: 0 auto; }
-    .header-left h1 { margin: 0; color: #1a237e; font-size: 1.6rem; }
+    .header-left h1 { margin: 0; color: #0d5368; font-size: 1.6rem; }
     .subtitle { margin: 4px 0 0; color: #666; font-size: 0.9rem; }
     .header-actions { display: flex; gap: 8px; align-items: center; }
     .running-bar { padding: 0 24px; max-width: 1200px; margin: 0 auto; }
-    .running-label { font-size: 0.85rem; color: #1a237e; font-weight: 500; display: block; margin-top: 4px; }
+    .running-label { font-size: 0.85rem; color: #0d5368; font-weight: 500; display: block; margin-top: 4px; }
     .dashboard { padding: 16px 24px; max-width: 1200px; margin: 0 auto; }
     .metrics { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-bottom: 16px; }
     .metric-card { text-align: center; }
     .metric-card mat-card-content { padding: 12px 8px; }
     .metric-card.pass { background: #e8f5e9; }
     .metric-card.warn { background: #fff3e0; }
-    .metric-icon { font-size: 28px; width: 28px; height: 28px; color: #1a237e; display: block; margin: 0 auto 4px; }
+    .metric-icon { font-size: 28px; width: 28px; height: 28px; color: #0d5368; display: block; margin: 0 auto 4px; }
     .metric-icon.text-green { color: #2e7d32; }
     .metric-icon.text-red { color: #c62828; }
-    .metric-value { display: block; font-size: 1.8rem; font-weight: 700; color: #1a237e; }
+    .metric-value { display: block; font-size: 1.8rem; font-weight: 700; color: #0d5368; }
     .metric-value.text-green { color: #2e7d32; }
     .metric-value.text-red { color: #c62828; }
     .metric-label { color: #666; font-size: 0.8rem; }
@@ -267,7 +267,7 @@ import { TestSuite, TestReport } from '../../models/test.models';
     .test-item.failed { color: #c62828; }
     .test-item.running { color: #f57f17; }
     .last-run { font-size: 0.8rem; color: #999; margin-top: 8px; }
-    h2 { color: #1a237e; margin: 16px 0 12px; }
+    h2 { color: #0d5368; margin: 16px 0 12px; }
     .section-header { display: flex; justify-content: space-between; align-items: center; }
     .recent-reports { margin-top: 24px; }
     .report-card { margin-bottom: 6px; border-left: 4px solid #4caf50; transition: transform 0.1s; }

@@ -65,10 +65,10 @@ import { User } from '../../models/user.model';
   styles: [`
     .admin-content { padding: 24px; }
     .page-header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
-    .page-header h1 { color: #1a237e; margin: 0; }
-    .user-count { background: #e8eaf6; color: #1a237e; padding: 4px 12px; border-radius: 16px; font-size: 0.85rem; }
+    .page-header h1 { color: #0d5368; margin: 0; }
+    .user-count { background: #eef5f7; color: #0d5368; padding: 4px 12px; border-radius: 16px; font-size: 0.85rem; }
     .data-table { width: 100%; border-collapse: collapse; }
-    .data-table th { text-align: left; padding: 12px; background: #e8eaf6; color: #1a237e; font-size: 0.85rem; }
+    .data-table th { text-align: left; padding: 12px; background: #eef5f7; color: #0d5368; font-size: 0.85rem; }
     .data-table td { padding: 8px 12px; border-bottom: 1px solid #eee; vertical-align: middle; }
     .role-select { width: 120px; font-size: 0.85rem; }
     .role-select ::ng-deep .mat-mdc-form-field-subscript-wrapper { display: none; }

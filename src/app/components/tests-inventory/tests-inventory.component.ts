@@ -128,7 +128,7 @@ import { TestSuite, TestCase } from '../../models/test.models';
     .page-container { max-width: 1200px; margin: 0 auto; padding: 24px; }
     .page-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
     .breadcrumb { font-size: 0.85rem; color: #6b7280; margin-bottom: 4px; }
-    .breadcrumb a { color: #5b4fc7; text-decoration: none; }
+    .breadcrumb a { color: #0E7490; text-decoration: none; }
     h1 { margin: 0; font-size: 1.75rem; color: #1e1e2e; }
     .subtitle { margin: 4px 0 0; color: #6b7280; }
     .summary-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 32px; }

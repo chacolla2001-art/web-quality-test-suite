@@ -75,13 +75,13 @@ import { TestSuite, TestReport } from '../../models/test.models';
   styles: [`
     .admin-content { padding: 24px; }
     .page-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; }
-    .page-header h1 { color: #1a237e; margin: 0; }
+    .page-header h1 { color: #0d5368; margin: 0; }
     .run-progress { margin-bottom: 16px; }
     .suite-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 16px; }
-    .suite-card { border-left: 4px solid #1a237e; }
+    .suite-card { border-left: 4px solid #0d5368; }
     .suite-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 16px 0; }
     .stat { text-align: center; }
-    .stat-value { display: block; font-size: 1.5rem; font-weight: 700; color: #1a237e; }
+    .stat-value { display: block; font-size: 1.5rem; font-weight: 700; color: #0d5368; }
     .stat-value.passed { color: #2e7d32; }
     .stat-value.failed { color: #c62828; }
     .stat-label { font-size: 0.8rem; color: #666; }

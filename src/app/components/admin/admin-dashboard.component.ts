@@ -134,18 +134,18 @@ import { TestSuite, TestReport } from '../../models/test.models';
   `,
   styles: [`
     .admin-content { padding: 24px; }
-    h1 { color: #1a237e; margin-bottom: 24px; }
+    h1 { color: #0d5368; margin-bottom: 24px; }
     .kpi-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px; }
     .kpi-card mat-card-content { display: flex; align-items: center; gap: 16px; }
     .kpi-icon { font-size: 40px; width: 40px; height: 40px; }
-    .kpi-icon.users { color: #1565c0; }
+    .kpi-icon.users { color: #0d637c; }
     .kpi-icon.suites { color: #6a1b9a; }
     .kpi-icon.tests { color: #00838f; }
     .kpi-icon.reports { color: #e65100; }
     .kpi-icon.rate { color: #2e7d32; }
     .kpi-icon.rate.bad { color: #c62828; }
     .kpi-icon.admins { color: #ad1457; }
-    .kpi-value { font-size: 1.8rem; font-weight: 700; color: #1a237e; display: block; }
+    .kpi-value { font-size: 1.8rem; font-weight: 700; color: #0d5368; display: block; }
     .kpi-label { font-size: 0.85rem; color: #666; }
     .charts-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px; }
     .bar-chart { padding: 8px 0; }
@@ -155,7 +155,7 @@ import { TestSuite, TestReport } from '../../models/test.models';
     .bar-fill { height: 100%; border-radius: 12px; transition: width 0.5s ease; }
     .bar-value { width: 30px; text-align: right; font-weight: 600; font-size: 0.85rem; }
     .data-table { width: 100%; border-collapse: collapse; }
-    .data-table th { text-align: left; padding: 10px 12px; background: #e8eaf6; color: #1a237e; font-size: 0.85rem; }
+    .data-table th { text-align: left; padding: 10px 12px; background: #eef5f7; color: #0d5368; font-size: 0.85rem; }
     .data-table td { padding: 10px 12px; border-bottom: 1px solid #eee; }
     .text-green { color: #2e7d32; font-weight: 600; }
     .text-red { color: #c62828; font-weight: 600; }
@@ -189,7 +189,7 @@ export class AdminDashboardComponent implements OnInit {
       const allTests = suites.flatMap(s => s.tests);
       this.totalTests = allTests.length;
 
-      const typeColors: Record<string, string> = { unit: '#1565c0', integration: '#6a1b9a', e2e: '#00838f', accessibility: '#e65100', performance: '#2e7d32' };
+      const typeColors: Record<string, string> = { unit: '#0d637c', integration: '#6a1b9a', e2e: '#00838f', accessibility: '#e65100', performance: '#2e7d32' };
       const typeCounts = allTests.reduce((acc, t) => { acc[t.type] = (acc[t.type] || 0) + 1; return acc; }, {} as Record<string, number>);
       const maxType = Math.max(...Object.values(typeCounts), 1);
       this.testsByType = Object.entries(typeCounts).map(([type, count]) => ({

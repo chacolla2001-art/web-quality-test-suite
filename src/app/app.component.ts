@@ -134,13 +134,13 @@ import { AuthState } from './models/user.model';
     .menu-header { padding: 12px 16px; }
     .menu-header strong { display: block; }
     .menu-header small { color: #6b7280; }
-    .role-badge { display: inline-block; margin-top: 4px; padding: 2px 8px; background: #ede9fe; color: #5b4fc7; border-radius: 12px; font-size: 0.75rem; text-transform: uppercase; font-weight: 600; }
+    .role-badge { display: inline-block; margin-top: 4px; padding: 2px 8px; background: #eef5f7; color: #0E7490; border-radius: 12px; font-size: 0.75rem; text-transform: uppercase; font-weight: 600; }
     .admin-container { height: calc(100vh - 64px); }
     .admin-sidenav { width: 240px; background: #fff; border-right: 1px solid #e5e7eb; }
-    .active-nav { background: #ede9fe !important; color: #5b4fc7 !important; border-radius: 8px; }
+    .active-nav { background: #eef5f7 !important; color: #0E7490 !important; border-radius: 8px; }
     .shortcuts-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 1000; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(2px); }
     .shortcuts-modal { background: white; border-radius: 16px; padding: 24px; min-width: 300px; box-shadow: 0 20px 60px rgba(0,0,0,0.15); }
-    .shortcuts-modal h3 { margin: 0 0 16px; color: #5b4fc7; }
+    .shortcuts-modal h3 { margin: 0 0 16px; color: #0E7490; }
     .shortcut-row { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid #f3f4f6; }
     kbd { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 6px; padding: 2px 8px; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; }
   `]
